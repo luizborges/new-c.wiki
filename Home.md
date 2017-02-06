@@ -60,23 +60,23 @@ See various examples in the folder 'examples'
 	int door;
     } car;
 
-/**
- * this function will be declared in header file,
- * because of the initial private word func
- */
-func int func(int text) { 
+    /**
+     * this function will be declared in header file,
+     * because of the initial private word func
+     */
+    func int func(int text) { 
         printf("this is a example!\n");
-}
-
-/**
- * this function will not be declared in header file,
- * because of the initial private word text
- */
-text int main (int argc, char **argv) // this function will not be declared in header file
-{
-	printf("hellow world!!\n");
-	return 0;
-}
+    }
+    
+    /**
+     * this function will not be declared in header file,
+     * because of the initial private word text
+     */
+    text int main (int argc, char **argv) // this function will not be declared in header file
+    {
+    	printf("hellow world!!\n");
+    	return 0;
+    }
 
 
 
