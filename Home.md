@@ -81,3 +81,49 @@ See various examples in the folder 'examples'
     #undef CLASS
     #undef SUPER_CLASS
     #undef SUPER
+
+You must open terminal and type de following command to execute the programming:
+    Achilles$ java -jar "AchillesParser.jar" main.jr
+
+In terminal you will see the following results, demonstrated the execution of the programming
+    Initing Parser Programming...
+    
+    Initing Parser... File: "main.jr"
+    Finished Parser - Time:: Milliseconds: 38
+    
+    End of the Programming.
+    Finished Parser - Time:: Milliseconds: 43
+
+The AchillesParser will generates two files.
+
+**main.c**
+	# include "main.h"
+	
+	
+	 int func ( int text ) {
+	printf ( "this is a example!\n" ) ;
+	}
+
+	 int main ( int argc , char **argv )
+	{
+	printf ( "hellow world!!\n" ) ;
+	return 0 ;
+	}
+
+
+**main.h**
+	# include "foo.h"
+	# define define1
+	# define define2
+	# define define3z
+	# include < stdio.h >
+	# include < stdlib.h >
+	extern int i ;
+	typedef struct {
+	int door ;
+	} car ;
+	
+	 int func ( int text ) ;
+	# undef CLASS
+	# undef SUPER_CLASS
+	# undef SUPER
