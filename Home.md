@@ -83,9 +83,11 @@ See various examples in the folder 'examples'
     #undef SUPER
 
 You must open terminal and type de following command to execute the programming:
-    Achilles$ java -jar "AchillesParser.jar" main.jr
 
-In terminal you will see the following results, demonstrated the execution of the programming
+    java -jar "AchillesParser.jar" main.jr
+
+In terminal you will see the following results, demonstrated the execution of the programming:
+
     Initing Parser Programming...
     
     Initing Parser... File: "main.jr"
@@ -97,6 +99,7 @@ In terminal you will see the following results, demonstrated the execution of th
 The AchillesParser will generates two files.
 
 **main.c**
+
 	# include "main.h"
 	
 	
@@ -112,6 +115,7 @@ The AchillesParser will generates two files.
 
 
 **main.h**
+
 	# include "foo.h"
 	# define define1
 	# define define2
@@ -122,7 +126,7 @@ The AchillesParser will generates two files.
 	typedef struct {
 	int door ;
 	} car ;
-	
+          	
 	 int func ( int text ) ;
 	# undef CLASS
 	# undef SUPER_CLASS
