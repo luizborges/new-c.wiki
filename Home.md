@@ -131,3 +131,8 @@ The AchillesParser will generates two files.
 	# undef CLASS
 	# undef SUPER_CLASS
 	# undef SUPER
+
+**Observations**
+
+* See that the parser will generates the files in the same directory that the father file.
+* You can pass many files you want to AchillesParser, the order execution will the the order passed to programming
