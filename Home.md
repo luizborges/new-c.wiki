@@ -18,10 +18,19 @@ If you write a 'my_file.jr', after you parser it with AchillesParser, you will r
 
 It is added two new private words in this parser **func** and **text**.
 
-But to this words works as private words, these must be the first words in declarations of a function.
+But to this words work as private words, these must be the first words in declarations of a function.
 
 These will not work as private words, if you use these as variable name, function name, struct name, and so on.
 
 Inner of the function you can use these words in the begging of the statement.
 
 
+## func
+This word in the begging of the function declaration, tell to the parser that it is a function that must be a declaration in the header file.
+
+## text
+This word in the begging of the function declaration, tell to the parser that it is a function that must **NOT** be a declaration in the header file.
+
+# How to use the parser
+
+java 
