@@ -45,20 +45,20 @@ See various examples in the folder 'examples'
 
 ## main.jr
 
-// some header.h
+    // some header.h
+    # include "foo.h"
+    #define define1
+    #define define2
+    #define define3z
 
-#define define1
-#define define2
-#define define3z
+    # include <stdio.h>
+    #include <stdlib.h>
 
-# include <stdio.h>
-#include <stdlib.h>
+    extern int i;
 
-extern int i;
-
-typedef struct {
+    typedef struct {
 	int door;
-} car;
+    } car;
 
 /**
  * this function will be declared in header file,
