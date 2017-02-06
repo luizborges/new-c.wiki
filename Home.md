@@ -72,14 +72,12 @@ See various examples in the folder 'examples'
      * this function will not be declared in header file,
      * because of the initial private word text
      */
-    text int main (int argc, char **argv) // this function will not be declared in header file
+    text int main (int argc, char **argv)
     {
     	printf("hellow world!!\n");
     	return 0;
     }
-
-
-
-#undef CLASS
-#undef SUPER_CLASS
-#undef SUPER
+    
+    #undef CLASS
+    #undef SUPER_CLASS
+    #undef SUPER
