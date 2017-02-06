@@ -135,4 +135,4 @@ The AchillesParser will generates two files.
 **Observations**
 
 * See that the parser will generates the files in the same directory that the father file.
-* You can pass many files you want to AchillesParser, the order execution will the the order passed to programming
+* You can pass many files you want to AchillesParser, the order execution will the the order passed to programming.
