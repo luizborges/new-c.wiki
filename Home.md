@@ -103,11 +103,11 @@ The AchillesParser will generates two files.
 	# include "main.h"
 	
 	
-	 int func ( int text ) {
+	int func ( int text ) {
 	printf ( "this is a example!\n" ) ;
 	}
 
-	 int main ( int argc , char **argv )
+	int main ( int argc , char **argv )
 	{
 	printf ( "hellow world!!\n" ) ;
 	return 0 ;
